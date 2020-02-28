@@ -22,7 +22,7 @@ The GenePattern tool provides 5 outputs.
 
 - Stdout.txt  - a text file containing the log information of the job submitted 
 - taskInfo.csv - File containing the descriptive information about the 195 tasks assessed
-- score.csv - File containing the matrix of relative quantifications of the activity of the 195 metabolic tasks (rows) for each sample (columns) of the input data set. Note that if the results present metabolic tasks associated with a negative score, it means that they cannot be calculated either due to the lack of gene expression data or due to the lack of gene information in the reference model used (see https://doi.org/10.1371/journal.pcbi.1006867.s006 for the list of supported metabolic task for each reference model).
+- score.csv - File containing the matrix of relative quantifications of the activity of the 195 metabolic tasks (rows) for each sample (columns) of the input data set. Note that if the results present metabolic tasks associated with a negative score, it means that they cannot be calculated either due to the lack of gene expression data or due to the lack of gene information in the reference model used ([download the list](https://doi.org/10.1371/journal.pcbi.1006867.s006) of supported metabolic task for each reference model).
 - score_binary.csv – File containing the binary version of the metabolic task score matrix.
 - Cellfieout.mat  - Matlab files containing the information related to the tasks (i.e., taskInfos), and the two score matrices (score and score_binary).
 
