@@ -15,28 +15,44 @@ For issues with the GenePattern module, please contact atwenzel@eng.ucsd.edu
 -	For **.mat** files, you need to provide a structure variable (named e.g. data) containing a cell field named “genes” containing the NCBI Entrez gene ID (one gene by cell) and a double field named “value” containing a matrix with gene expression value for each of the sample you want to evaluate (i.e. with rows corresponding to genes and columns corresponding to samples). See available example [dataTest.mat](https://github.com/LewisLabUCSD/CellFie/blob/master/test/suite/dataTest.mat)
 -	For **.csv** or **.xlsx** files, you need to provide an expression matrix with rows corresponding to genes and columns corresponding to samples. The first column is the list of genes NCBI Entrez gene ID and the first header row should start with “genes” and be followed by the name of each sample present in your dataset. See available example [dataTest.csv](https://github.com/LewisLabUCSD/CellFie/blob/master/test/suite/dataTest.csv) or [dataTest.xlsx](https://github.com/LewisLabUCSD/CellFie/blob/master/test/suite/dataTest.xlsx)
 -	Note: The list of genes and associated NCBI Entrez ID present in each reference model can be [downloaded here](https://github.com/LewisLabUCSD/CellFie/raw/master/docs/NCBI_Entrez_gene_ID_models.xlsx)
+
 •	**SampleNumber** - The number of samples in the input file to analyze
+
 •	**ReferenceModel** - Name of the reference model to use to compute metabolic task scores. See section “List of available genome-scale metabolic models” for more details.
+
 •	**ThreshType** - The thresholding type to use (global or local). See section “Threshold definition” for more details.
+
 •	**PercentileOrValue** - The type of threshold to use (user-supplied cutoff values or cutoff percentiles). See section “Threshold definition” for more details.
+
 •	**LocalThresholdType** - The type of local thresholding (minmaxmean or mean). See section “Threshold definition” for more details.
+
 •	**ThresholdLowerBound** - The lower bound to use for thresholding (value or percentile). See section “Threshold definition” for more details.
+
 •	**ThresholdUpperBound** - The upper bound to use for thresholding (value or percentile). See section “Threshold definition” for more details.
 
-**Gene expression matrix can be provide in .mat, .csv, or .xlsx**
-- For **.mat** files, you need to provide a structure variable (named e.g. data) containing a cell field named “genes” containing the NCBI Entrez gene ID (one gene by cell) and a double field named “value” containing a matrix with gene expression value for each of the sample you want to evaluate (i.e. with rows corresponding to genes and columns corresponding to samples). See available example [dataTest.mat](https://github.com/LewisLabUCSD/CellFie/blob/master/test/suite/dataTest.mat)
-- For **.csv or .xlsx** files, you need to provide an expression matrix with rows corresponding to genes and columns corresponding to samples. The first column is the list of genes NCBI Entrez gene ID and the first header row should start with “genes” and be followed by the name of each sample present in your dataset. See available example [dataTest.csv](https://github.com/LewisLabUCSD/CellFie/blob/master/test/suite/dataTest.csv) or [dataTest.xlsx](https://github.com/LewisLabUCSD/CellFie/blob/master/test/suite/dataTest.xlsx)
-
-Note: The list of genes and associated NCBI Entrez ID present in each reference model can be [downloaded here](https://github.com/LewisLabUCSD/CellFie/raw/master/docs/NCBI_Entrez_gene_ID_models.xlsx)
-
-## Output:
+## GenePattern Module Outputs
 The GenePattern tool provides 5 outputs.
 
-- Stdout.txt  - a text file containing the log information of the job submitted
-- taskInfo.csv - File containing the descriptive information about the 195 tasks assessed
-- score.csv - File containing the matrix of relative quantifications of the activity of the 195 metabolic tasks (rows) for each sample (columns) of the input data set. Note that if the results present metabolic tasks associated with a negative score, it means that they cannot be calculated either due to the lack of gene expression data or due to the lack of gene information in the reference model used ([download the list](https://doi.org/10.1371/journal.pcbi.1006867.s006) of supported metabolic task for each reference model).
-- score_binary.csv – File containing the binary version of the metabolic task score matrix.
-- Cellfieout.mat  - Matlab files containing the information related to the tasks (i.e., taskInfos), and the two score matrices (score and score_binary).
+- **Stdout.txt**  - a text file containing the log information of the job submitted
+- **taskInfo.csv** - File containing the descriptive information about the 195 tasks assessed
+- **score.csv** - File containing the matrix of relative quantifications of the activity of the 195 metabolic tasks (rows) for each sample (columns) of the input data set. Note that if the results present metabolic tasks associated with a negative score, it means that they cannot be calculated either due to the lack of gene expression data or due to the lack of gene information in the reference model used ([download the list](https://doi.org/10.1371/journal.pcbi.1006867.s006) of supported metabolic task for each reference model).
+- **score_binary.csv** – File containing the binary version of the metabolic task score matrix.
+- **Cellfieout.mat**  - Matlab files containing the information related to the tasks (i.e., taskInfos), and the two score matrices (score and score_binary).
+
+## List of available genome-scale models
+### Human models
+-	Human_recon_2_2 - Swainston, N. et al. (2016) Recon 2.2: from reconstruction model of human metabolism. Metabolomics, 12, 109.
+-	Human_iHsa : Blais et al. (2017) Reconciled rat and human metabolic networks for comparative toxigenomics and biomarker predictions. Nature Communications, 8:14250
+
+### Rat model
+-	Rat_iRno : Blais et al. (2017) Reconciled rat and human metabolic networks for comparative toxigenomics and biomarker predictions. Nature Communications, 8:14250
+
+### Mouse model
+-	Mouse_iMM1415 : Sigurdsson et al. (2010) A detailed genome-wide reconstruction of mouse metabolism based on human Recon1. BMC Systems Biology, 4:140.
+
+### CHO model
+-	CHO_iCHOv : Hefzi et al. (2016) A consensus Genome-scale reconstruction of Chinese Hamster Ovary cell metabolism. Cell Systems, 3(5):434-443.
+
 
 ## Computation framework of the metabolic tasks
 
@@ -78,19 +94,6 @@ We propose two approaches to describe the scheme of threshold imposition on expr
 *	MinMaxMean - the threshold for a gene is determined by the mean of expression values observed for that gene among all the samples, tissues, or conditions BUT the threshold :(i) must be higher or equal to a lower bound and (ii) must be lower or equal to an upper bound. The lower and upper bound can be defined using a value introduced by the user or based on a percentile of the distribution of expression value for all the genes and across all samples of your dataset. The MinMaxMean option ensures that genes with very low expression values across all the samples will never be considered as active and genes with very high expression across samples are always considered as active (option only available if more than 3 samples are provided by the user).
 
 
-## List of available genome-scale models
-### Human models
--	Human_recon_2_2 - Swainston, N. et al. (2016) Recon 2.2: from reconstruction model of human metabolism. Metabolomics, 12, 109.
--	Human_iHsa : Blais et al. (2017) Reconciled rat and human metabolic networks for comparative toxigenomics and biomarker predictions. Nature Communications, 8:14250
-
-### Rat model
--	Rat_iRno : Blais et al. (2017) Reconciled rat and human metabolic networks for comparative toxigenomics and biomarker predictions. Nature Communications, 8:14250
-
-### Mouse model
--	Mouse_iMM1415 : Sigurdsson et al. (2010) A detailed genome-wide reconstruction of mouse metabolism based on human Recon1. BMC Systems Biology, 4:140.
-
-### CHO model
--	CHO_iCHOv : Hefzi et al. (2016) A consensus Genome-scale reconstruction of Chinese Hamster Ovary cell metabolism. Cell Systems, 3(5):434-443.
 
 
 
