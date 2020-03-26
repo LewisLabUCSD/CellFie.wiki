@@ -11,33 +11,33 @@ We welcome any comments, bug reports, and feature requests. Please send all feed
 For issues with the GenePattern module, please contact atwenzel@eng.ucsd.edu
 
 ## GenePattern Module Inputs
-•	**InputData** - Gene expression matrix can be provided in .mat, .csv, or .xlsx
--	For **.mat** files, you need to provide a structure variable (named e.g. data) containing a cell field named “genes” containing the NCBI Entrez gene ID (one gene by cell) and a double field named “value” containing a matrix with gene expression value for each of the sample you want to evaluate (i.e. with rows corresponding to genes and columns corresponding to samples). See available example [dataTest.mat](https://github.com/LewisLabUCSD/CellFie/blob/master/test/suite/dataTest.mat)
--	For **.csv** or **.xlsx** files, you need to provide an expression matrix with rows corresponding to genes and columns corresponding to samples. The first column is the list of genes NCBI Entrez gene ID and the first header row should start with “genes” and be followed by the name of each sample present in your dataset. See available example [dataTest.csv](https://github.com/LewisLabUCSD/CellFie/blob/master/test/suite/dataTest.csv) or [dataTest.xlsx](https://github.com/LewisLabUCSD/CellFie/blob/master/test/suite/dataTest.xlsx)
--	Note: The list of genes and associated NCBI Entrez ID present in each reference model can be [downloaded here](https://github.com/LewisLabUCSD/CellFie/raw/master/docs/NCBI_Entrez_gene_ID_models.xlsx)
+-	**InputData**\* - Gene expression matrix can be provided in .mat, .csv, or .xlsx
+•	For **.mat** files, you need to provide a structure variable (named e.g. data) containing a cell field named “genes” containing the NCBI Entrez gene ID (one gene by cell) and a double field named “value” containing a matrix with gene expression value for each of the sample you want to evaluate (i.e. with rows corresponding to genes and columns corresponding to samples). See available example [dataTest.mat](https://github.com/LewisLabUCSD/CellFie/blob/master/test/suite/dataTest.mat)
+•	For **.csv** or **.xlsx** files, you need to provide an expression matrix with rows corresponding to genes and columns corresponding to samples. The first column is the list of genes NCBI Entrez gene ID and the first header row should start with “genes” and be followed by the name of each sample present in your dataset. See available example [dataTest.csv](https://github.com/LewisLabUCSD/CellFie/blob/master/test/suite/dataTest.csv) or [dataTest.xlsx](https://github.com/LewisLabUCSD/CellFie/blob/master/test/suite/dataTest.xlsx)
+•	Note: The list of genes and associated NCBI Entrez ID present in each reference model can be [downloaded here](https://github.com/LewisLabUCSD/CellFie/raw/master/docs/NCBI_Entrez_gene_ID_models.xlsx)
 
-•	**SampleNumber** - The number of samples in the input file to analyze
+-	**SampleNumber**\* - The number of samples in the input file to analyze
 
-•	**ReferenceModel** - Name of the reference model to use to compute metabolic task scores. See section “List of available genome-scale metabolic models” for more details.
+-	**ReferenceModel**\* - Name of the reference model to use to compute metabolic task scores. See section “List of available genome-scale metabolic models” for more details.
 
-•	**ThreshType** - The thresholding type to use (global or local). See section “Threshold definition” for more details.
+-	**ThreshType**\* - The thresholding type to use (global or local). See section “Threshold definition” for more details.
 
-•	**PercentileOrValue** - The type of threshold to use (user-supplied cutoff values or cutoff percentiles). See section “Threshold definition” for more details.
+-	**PercentileOrValue**\* - The type of threshold to use (user-supplied cutoff values or cutoff percentiles). See section “Threshold definition” for more details.
 
-•	**LocalThresholdType** - The type of local thresholding (minmaxmean or mean). See section “Threshold definition” for more details.
+-	**LocalThresholdType**\* - The type of local thresholding (minmaxmean or mean). See section “Threshold definition” for more details.
 
-•	**ThresholdLowerBound** - The lower bound to use for thresholding (value or percentile). See section “Threshold definition” for more details.
+-	**ThresholdLowerBound**\* - The lower bound to use for thresholding (value or percentile). See section “Threshold definition” for more details.
 
-•	**ThresholdUpperBound** - The upper bound to use for thresholding (value or percentile). See section “Threshold definition” for more details.
+-	**ThresholdUpperBound**\* - The upper bound to use for thresholding (value or percentile). See section “Threshold definition” for more details.
 
 ## GenePattern Module Outputs
 The GenePattern tool provides 5 outputs.
 
-- **Stdout.txt**  - a text file containing the log information of the job submitted
-- **taskInfo.csv** - File containing the descriptive information about the 195 tasks assessed
-- **score.csv** - File containing the matrix of relative quantifications of the activity of the 195 metabolic tasks (rows) for each sample (columns) of the input data set. Note that if the results present metabolic tasks associated with a negative score, it means that they cannot be calculated either due to the lack of gene expression data or due to the lack of gene information in the reference model used ([download the list](https://doi.org/10.1371/journal.pcbi.1006867.s006) of supported metabolic task for each reference model).
-- **score_binary.csv** – File containing the binary version of the metabolic task score matrix.
-- **Cellfieout.mat**  - Matlab files containing the information related to the tasks (i.e., taskInfos), and the two score matrices (score and score_binary).
+-	**Stdout.txt**  - a text file containing the log information of the job submitted
+-	**taskInfo.csv** - File containing the descriptive information about the 195 tasks assessed
+-	**score.csv** - File containing the matrix of relative quantifications of the activity of the 195 metabolic tasks (rows) for each sample (columns) of the input data set. Note that if the results present metabolic tasks associated with a negative score, it means that they cannot be calculated either due to the lack of gene expression data or due to the lack of gene information in the reference model used ([download the list](https://doi.org/10.1371/journal.pcbi.1006867.s006) of supported metabolic task for each reference model).
+-	**score_binary.csv** – File containing the binary version of the metabolic task score matrix.
+-	**Cellfieout.mat**  - Matlab files containing the information related to the tasks (i.e., taskInfos), and the two score matrices (score and score_binary).
 
 ## List of available genome-scale models
 ### Human models
@@ -86,27 +86,13 @@ MT score provides a relative quantification of the activity of a metabolic task 
 We propose two approaches to describe the scheme of threshold imposition on expression value for gene and/or reaction to be considered as “active”.
 
 
-1.	Global approach, the threshold value is the same for all the genes. The global approach is mainly applied when only one sample is available (i.e. sample could be associated with a condition, a cell-type or a tissue) and/or no information is available in the literature to define expression threshold for a single gene. The user can define the global threshold using a value or a percentile
-* 	value: the user provides the gene expression value for which a gene will be considered as active;
-* 	percentile: the threshold value will be defined based on a percentile (defined by the user) of the distribution of expression value for all the genes and across all samples of the user dataset
-2.	Local approach, the threshold value is different for all the genes. The local approach is often applied when multiple samples are available as it allows having a relative assessment of the activity of a gene across samples. Multiple options are available to compute the local thresholds:
-*	Mean - the threshold for a gene is defined as the mean expression value of this gene across all the samples, tissues, or conditions (option only available if more than 3 samples are provided by the user).
-*	MinMaxMean - the threshold for a gene is determined by the mean of expression values observed for that gene among all the samples, tissues, or conditions BUT the threshold :(i) must be higher or equal to a lower bound and (ii) must be lower or equal to an upper bound. The lower and upper bound can be defined using a value introduced by the user or based on a percentile of the distribution of expression value for all the genes and across all samples of your dataset. The MinMaxMean option ensures that genes with very low expression values across all the samples will never be considered as active and genes with very high expression across samples are always considered as active (option only available if more than 3 samples are provided by the user).
-
-
-
-
+-	**Global approach**, the threshold value is the same for all the genes. The global approach is mainly applied when only one sample is available (i.e. sample could be associated with a condition, a cell-type or a tissue) and/or no information is available in the literature to define expression threshold for a single gene. The user can define the global threshold using a value or a percentile
+•	**value** - the user provides the gene expression value for which a gene will be considered as active;
+•	**percentile** - the threshold value will be defined based on a percentile (defined by the user) of the distribution of expression value for all the genes and across all samples of the user dataset
+-	**Local approach**, the threshold value is different for all the genes. The local approach is often applied when multiple samples are available as it allows having a relative assessment of the activity of a gene across samples. Multiple options are available to compute the local thresholds:
+•	**Mean** - the threshold for a gene is defined as the mean expression value of this gene across all the samples, tissues, or conditions (option only available if more than 3 samples are provided by the user).
+•	**MinMaxMean** - the threshold for a gene is determined by the mean of expression values observed for that gene among all the samples, tissues, or conditions BUT the threshold :(i) must be higher or equal to a lower bound and (ii) must be lower or equal to an upper bound. The lower and upper bound can be defined using a value introduced by the user or based on a percentile of the distribution of expression value for all the genes and across all samples of your dataset. The MinMaxMean option ensures that genes with very low expression values across all the samples will never be considered as active and genes with very high expression across samples are always considered as active (option only available if more than 3 samples are provided by the user).
 
 ## Information about the curation of metabolic tasks
 The curation has been done by first taking the union of previously published lists of metabolic tasks (Recon2 and iHsa). We removed duplicated tasks or lumped the ones that were relying on the description of similar metabolic functions. Each remaining task for which we didn’t found significant biological evidence has been removed. We also created 9 new tasks that were essential for the acquisition of already described metabolic function (i.e. intermediary biosynthetic steps for the acquisition of a task). Doing so, we obtained a collection of 195 tasks associated to 7 systems (energy, nucleotide, carbohydrates, amino acid, lipid, vitamin & cofactor, and glycan metabolism).
 
-## GenePattern Module Parameters
-
-- **InputData**\* -     A .mat, .csv, or .xlsx expression matrix with rows corresponding to genes and columns corresponding to samples. Should contain a header row starting with "genes" and containing all of the sample names.
-- **SampleNumber**\* -  The number of samples in the input file to analyze
-- **ReferenceModel**\* -    Name of the reference model to use to compute metabolic task scores
-- **ThreshType**\* - 	The thresholding type to use - global or local
-- **PercentileOrValue**\* - The type of threshold to use, either user-supplied cutoff values or cutoff percentiles
-- **LocalThresholdType**\* - The type of local thresholding, either minmaxmean or mean
-- **ThresholdLowerBound**\* - The lower bound to use for thresholding, either a value or a percentile
-- **ThresholdUpperBound**\* - The upper bound to use for thresholding, either a value or a percentile
