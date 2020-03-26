@@ -55,7 +55,7 @@ We define a metabolic task as the capacity of producing a defined list of output
     
 We developed a computation framework for attributing a score to each metabolic task based on the availability of transcriptomic data. To this end, we first attribute a gene activity level (GAL) for each gene present in the model and for which expression data have been provided.
     
-** <div align="center"> GAL=5*log(1+ gene expression value / threshold) </div>**
+**GAL=5*log(1+ gene expression value / threshold)**   
     
 We propose multiple options to define the threshold (see section Threshold Definition for more details).
     
@@ -65,7 +65,7 @@ We also computed the significance of each gene selected with regard to its overa
     
 Finally, the metabolic score can be computed as the mean of the product of the activity level of each reaction with the significance of its associated gene:
     
-<div align="center">**MT score= sum(RAL*S)/number of reactions involved in the task**</div>
+**MT score= sum(RAL*S)/number of reactions involved in the task**   
      
 MT score provides a relative quantification of the activity of a metabolic task in a specific condition based on the availability of data for multiple conditions. Indeed, it has been shown that some important housekeeping genes always present very low expression value. Therefore, a metabolic function that will completely rely on this set of gene will actually always present very low MT score. Contrarily, some tasks can be associated with gene presenting very high expression levels. Therefore, MT scores cannot be compared across tasks but only across samples. To partly overcome this problem, we also propose this scoring approach in its binary version to determine whether a metabolic task is active or not based on a gene expression profile. To this end, the MT score no longer take into account the significance of gene determinant for each reaction but is just computed as the mean of the reaction activity levels. Doing so, a metabolic task will be considered as active if its MT score in its binary version has a value superior to 5log(2).
 
