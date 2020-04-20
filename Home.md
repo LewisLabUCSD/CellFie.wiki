@@ -17,6 +17,8 @@ See below the content of the wiki :
 
 - [Information about the curation process of the metabolic tasks](https://github.com/LewisLabUCSD/CellFie/wiki/Information-about-the-curation-of-metabolic-tasks)
 
+- [Information about how to run CellFie using Matlab](https://github.com/LewisLabUCSD/CellFie/wiki/Running-CellFie-in-Matlab)
+
 
 We welcome any comments, bug reports, and feature requests. Please send all feedback to arichelleres@gmail.com
 
