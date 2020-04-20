@@ -1,5 +1,5 @@
-## GenePattern Module Inputs
-- **InputData**\* - Gene expression matrix can be provided in .mat, .csv, or .xlsx 
+## 1.	Data Preparation
+Gene expression matrix can be provided in .mat, .csv, or .xlsx 
     
      • For **.mat** files, you need to provide a structure variable (named e.g. data) containing a cell field named “genes” containing the NCBI Entrez gene ID (one gene by cell) and a double field named “value” containing a matrix with gene expression value for each of the sample you want to evaluate (i.e. with rows corresponding to genes and columns corresponding to samples). See available example [dataTest.mat](https://github.com/LewisLabUCSD/CellFie/blob/master/test/suite/dataTest.mat) 
 
@@ -7,8 +7,19 @@
 
      • Note: The list of genes and associated NCBI Entrez ID present in each reference model can be [downloaded here](https://github.com/LewisLabUCSD/CellFie/raw/master/docs/NCBI_Entrez_gene_ID_models.xlsx) 
 
-- **SampleNumber**\* - The number of samples in the input file to analyze. 
-- **ReferenceModel**\* - Name of the reference model to use to compute metabolic task scores. See section “List of available genome-scale metabolic models” for more details. 
+## 2.	The CellFie GenePattern Module
+Navigate to the [CellFie Module](https://genepattern.org/).  The following steps will walk you through how to set up the analysis.
+
+### 2.1.	Basic Parameters
+CellFie requires three user defined inputs:
+<img src="https://github.com/LewisLabUCSD/CellFie/blob/master/Images/GenePatternTutorial/GP_image21.png">
+
+- **Data**\* - This is where you upload your gene expression dataset.  If the input data is on your computer, click on **Upload File…**\* and select the .mat or .csv file.  If you are using data hosted online (eg. github), you may provide the URL by clicking on **Add Path or URL…**\* 
+- **SampleNumber**\* - This refers to the number of samples present in your data.  The example [dataTest.csv](https://github.com/LewisLabUCSD/CellFie/blob/master/test/suite/dataTest.csv) includes 3 samples.
+- **ReferenceModel**\* - Name of the reference model to use to compute metabolic task scores.The drop down menu will prompt you to choose the species specific [genome-scale metabolic model](https://github.com/LewisLabUCSD/CellFie/wiki/List-of-available-genome-scale-models) to be used for the analysis.  The example [dataTest.csv](https://github.com/LewisLabUCSD/CellFie/blob/master/test/suite/dataTest.csv) is a set of data from  a human cell, therefore users would select **Human_recon_2_2**\*.  If you are unsure which model to select, you can check out these lists of [NCBI Entrez IDs] (https://github.com/LewisLabUCSD/CellFie/raw/master/docs/NCBI_Entrez_gene_ID_models.xlsx)  present in each of the reference models to ensure compatibility with your data.
+
+### 2.2.	Advanced Parameters
+
 - **ThreshType**\* - The thresholding type to use (global or local). See section “Threshold definition” for more details. 
 - **PercentileOrValue**\* - The type of threshold to use (user-supplied cutoff values or cutoff percentiles). See section “Threshold definition” for more details. 
 - **LocalThresholdType**\* - The type of local thresholding (minmaxmean or mean). See section “Threshold definition” for more details. 
