@@ -52,14 +52,14 @@ The GenePattern tool provides 6 outputs.
 - **score.csv** - File containing the matrix of relative quantifications of the activity of the 195 metabolic tasks (rows) for each sample (columns) of the input data set. Note that if the results present metabolic tasks associated with a negative score, it means that they cannot be calculated either due to the lack of gene expression data or due to the lack of gene information in the reference model used ([download the list](https://doi.org/10.1371/journal.pcbi.1006867.s006) of supported metabolic task for each reference model).
 - **score_binary.csv** – File containing the binary version of the metabolic task score matrix.
 - **detailScoring.csv** – This file contains 8 columns for each sample with detailed information about the essential reaction scores:
-i.	Column 1: sample ID
-ii.	Column 2: task ID
-iii.	Column 3: task score for this sample
-iv.	Column 4: binary task score for this sample
-v.	Column 5: essential reaction associated with this task
-vi.	Column 6: expression score associated with the reaction listed in column 5
-vii.	Column 7: gene used to determine the expression of the reaction in column 5
-viii.	Column 8: original expression value of the gene listed in column 7
+  - Column 1: sample ID
+  - Column 2: task ID
+  - Column 3: task score for this sample
+  - Column 4: binary task score for this sample
+  - Column 5: essential reaction associated with this task
+  - Column 6: expression score associated with the reaction listed in column 5
+  - Column 7: gene used to determine the expression of the reaction in column 5
+  - Column 8: original expression value of the gene listed in column 7
 Information is concatenated horizontally therefore columns 9-16 will contain information for sample 2, columns 17-24 will contain information for sample 3, etc.
 
 - **Cellfieout.mat**  - Matlab files containing the information related to the tasks (i.e., taskInfos), and the two score matrices (score and score_binary).
