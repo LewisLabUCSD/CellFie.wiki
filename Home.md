@@ -1,7 +1,6 @@
 # **CellFie**: Cellular Functions InferencE
 
-![Cellfie_Logo](https://github.com/LewisLabUCSD/CellFie/blob/master/logo_with_name.png)
-
+<img src="https://github.com/LewisLabUCSD/CellFie/blob/master/logo_with_name.png" width="250" height="250">
 
 An alternative approach for the interpretation of omics data (e.g., differentially expressed genes) that captures the simplicity of enrichment analyses, while providing deeper mechanistic insights into how differential expression impacts specific cellular functions. This approach enables the investigation of hundreds of metabolic tasks curated from literature covering 7 major metabolic activities of a cell (energy generation, nucleotide, carbohydrate, amino acid, lipid, vitamin & cofactor and glycan metabolism) and 4 mammalian organisms (human, rat, mouse and CHO cells). This platform can be used to predict the activity of these metabolic functions from transcriptomic data to comprehensively quantify the propensity of a cell line or tissue to express a metabolic function.
 
