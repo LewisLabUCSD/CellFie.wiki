@@ -8,7 +8,7 @@ We welcome any comments, bug reports, and feature requests. Please send all feed
 
 For issues with the GenePattern module, please contact atwenzel@eng.ucsd.edu
 
-## GenePattern Module Inputs and Outputs
+[GenePattern Module Inputs and Outputs](https://github.com/LewisLabUCSD/CellFie/wiki/Description-of-GenePattern-Inputs-and-Outputs)
 
 
 ## List of available genome-scale models
