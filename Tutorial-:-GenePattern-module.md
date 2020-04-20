@@ -28,24 +28,24 @@ Users have the option to change the type of thresholding by modifying the advanc
 
 
 If you selected the _**global thresholding approach**_:
-- **Global Cutoff**\* - Enter the value or percentile defining the gene activity threshold.
+- **Global Cutoff**\* - Enter the value or percentile defining the gene activity threshold.See [here](https://github.com/LewisLabUCSD/CellFie/wiki/Threshold-definition) for more details. 
 
 
 If you selected local _**thresholding approach**_:
-- **Local Threshold Type**\* - Use the drop-down menu to define the type of local approach; either **mean** (the threshold for a gene is defined as the mean expression value of this gene across all the samples) or **minmaxmean** (the threshold for a gene is determined by the mean of expression values observed for that gene among all the samples BUT the threshold : (i) must be higher or equal to a lower bound and (ii) must be lower or equal to an upper bound).
-- **LowerBound**\* - If you selected the type **minmaxmean** for the local thresholding approach, this parameter specifies the lower bound used to define which gene are always inactive (enter a value or a percentile).
-- **UpperBound**\* - If you selected the type **minmaxmean** for the local thresholding approach, this parameter specifies the upper bound used to define which gene are always inactive (enter a value or a percentile).
+- **Local Threshold Type**\* - Use the drop-down menu to define the type of local approach; either **mean** (the threshold for a gene is defined as the mean expression value of this gene across all the samples) or **minmaxmean** (the threshold for a gene is determined by the mean of expression values observed for that gene among all the samples BUT the threshold : (i) must be higher or equal to a lower bound and (ii) must be lower or equal to an upper bound).See [here](https://github.com/LewisLabUCSD/CellFie/wiki/Threshold-definition) for more details. 
+- **LowerBound**\* - If you selected the type **minmaxmean** for the local thresholding approach, this parameter specifies the lower bound used to define which gene are always inactive (enter a value or a percentile).See [here](https://github.com/LewisLabUCSD/CellFie/wiki/Threshold-definition) for more details. 
+- **UpperBound**\* - If you selected the type **minmaxmean** for the local thresholding approach, this parameter specifies the upper bound used to define which gene are always inactive (enter a value or a percentile).See [here](https://github.com/LewisLabUCSD/CellFie/wiki/Threshold-definition) for more details. 
 <img src="https://github.com/LewisLabUCSD/CellFie/blob/master/Images/GenePatternTutorial/GP_image22C.png">
 
-##3. GenePattern Module Outputs
+## 3.	GenePattern Module Outputs
 Once your run has finished successfully, you will see a blue checkmark in the top right corner of the window.
 <img src="https://github.com/LewisLabUCSD/CellFie/blob/master/Images/GenePatternTutorial/GP_image3.png">
 
-###3.1	Downloading your results
+### 3.1	Downloading your results
 Results can be downloaded by navigating to the Jobs tab on the right hand panel, clicking on your CellFie run, and selecting Download Job.
 <img src="https://github.com/LewisLabUCSD/CellFie/blob/master/Images/GenePatternTutorial/GP_image31.png">
 
-###3.2	Description of the output files
+### 3.2	Description of the output files
 The GenePattern tool provides 6 outputs.
 - **Stdout.txt**  - a text file containing the log information of the job submitted
 - **taskInfo.csv** - File containing the descriptive information about the 195 tasks assessed
