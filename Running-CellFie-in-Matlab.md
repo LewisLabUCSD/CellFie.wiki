@@ -29,7 +29,6 @@ savepath
 ## Quick Start
 
 ```matlab
-%matlab
 %% Load an example dataset (expression matrix: entrez ids x samples)
 load 'test/suite/dataTest.mat'
 %% Define the number of samples (equal to the column number of the expression matrix)
