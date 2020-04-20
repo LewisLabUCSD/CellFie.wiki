@@ -20,15 +20,7 @@ Information is concatenated horizontally therefore columns 9-16 will contain inf
 
 ### 1.2	Extracting sample reaction scores into a file compatible with Escher (CSV or JSON)
 A data file needs to be made for every sample you want to visualize.    A CSV data file should have 1 header row, 1 reaction ID column, and 1 data value column containing the reaction scores.  To do this, simply copy-paste the essential reaction and expression score columns from detailScoring (columns 5 and 6 respectively) into a new document.  An example might look like this:
- 
-Reaction data can also be loaded in the form of a JSON file.  Check out this Escher tutorial to guide you in generating proper JSON data files.
 
-## 2.	Creating CellFie Escher maps
-
-### 2.1 Launching a blank workspace in Escher  
-When you open the Escher website, you will see a launch page that looks like this:
-
-/***
 | Rxn ID      | Rxn Score  |
 |-------------|------------|
 |L_LACtcm     |6,181       |
@@ -44,7 +36,14 @@ When you open the Escher website, you will see a launch page that looks like thi
 |MDHm         |6,806       |
 |SUCD1m       |4,173       |
 |SUCOAS1m     |3,560       |
-***/
+
+Reaction data can also be loaded in the form of a JSON file.  Check out this [Escher tutorial](https://escher.readthedocs.io/en/latest/getting_started.html#loading-reaction-gene-and-metabolite-data) to guide you in generating proper JSON data files.
+
+## 2.	Creating CellFie Escher maps
+
+### 2.1 Launching a blank workspace in Escher  
+When you open the Escher website, you will see a launch page that looks like this:
+
 
 Select None for both Map and Model (you will be uploading your own CellFie maps and models later).  Then click Load map to open the Escher builder.
 
