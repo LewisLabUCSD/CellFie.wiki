@@ -10,13 +10,12 @@ For issues with the GenePattern module, please contact atwenzel@eng.ucsd.edu
 
 [GenePattern Module Inputs and Outputs](https://github.com/LewisLabUCSD/CellFie/wiki/Description-of-GenePattern-Inputs-and-Outputs)
 
+[List of available genome-scale models](https://github.com/LewisLabUCSD/CellFie/wiki/List-of-available-genome-scale-models)
 
-## List of available genome-scale models
-   
-## Computation framework of the metabolic tasks
+[Computation framework of the metabolic tasks](https://github.com/LewisLabUCSD/CellFie/wiki/Computation-framework-of-the-metabolic-tasks)
 
-## Threshold definition
+[Threshold definition](https://github.com/LewisLabUCSD/CellFie/wiki/Threshold-definition)
 
-## Information about the curation of metabolic tasks
+[Information about the curation of metabolic tasks](https://github.com/LewisLabUCSD/CellFie/wiki/Information-about-the-curation-of-metabolic-tasks)
 
 
