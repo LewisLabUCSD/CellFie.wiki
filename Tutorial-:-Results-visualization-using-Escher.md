@@ -1,7 +1,7 @@
-Users may easily visualize their CellFie tasks using the Escher webtool.  For this you will need:
+Users may easily visualize their CellFie tasks using the [Escher webtool](https://escher.github.io/#/).  For this you will need:
 - File containing the list of essential reactions and their associated scores for each sample (extracted from detailScoring.csv)
-- Escher maps for the CellFie tasks
-- COBRA model used for the CellFie analysis (optional)
+- [Escher maps](https://github.com/LewisLabUCSD/CellFie/tree/master/Escher%20maps) for the CellFie tasks
+- The genome-scale model used for the CellFie analysis (optional)
 
 ## 1.	Extracting reaction scores from the detailScoring matrix
 
@@ -28,8 +28,23 @@ Reaction data can also be loaded in the form of a JSON file.  Check out this Esc
 ### 2.1 Launching a blank workspace in Escher  
 When you open the Escher website, you will see a launch page that looks like this:
 
- 
-
+ /***
+| Rxn ID      | Rxn Score  |
+|-------------|------------|
+|L_LACtcm     |6,181       |
+|L_LACtm      |3,714       |
+|NADH2_u10m   |0,001       |
+|SUCD1m       |4,173       |
+|PDHm         |2,637       |
+|ACONTm       |4,083       |
+|AKGDm        |2,637       |
+|CSm          |5,044       |
+|FUMm         |3,694       |
+|ICDHxm       |3,924       |
+|MDHm         |6,806       |
+|SUCD1m       |4,173       |
+|SUCOAS1m     |3,560       |
+***/
 Select None for both Map and Model (you will be uploading your own CellFie maps and models later).  Then click Load map to open the Escher builder.
 
 ### 2.2 Loading the CellFie process map
