@@ -50,12 +50,12 @@ Select None for both Map and Model (you will be uploading your own CellFie maps 
 
 ### 2.2 Loading the CellFie process map
 There are 6 [CellFie Escher maps](https://github.com/LewisLabUCSD/CellFie/tree/master/Escher%20maps) that can be used to visualized various metabolic processes: 
-1) amino acid metabolism, 
-2) carbohydrate metabolism, 
-3) energy & nucleotide metabolism, 
-4) glycan metabolism, 
-5) lipids metabolism, and 
-6) vitamin & cofactor metabolism.  
+- amino acid metabolism 
+- carbohydrate metabolism
+- energy & nucleotide metabolism
+- glycan metabolism
+- lipids metabolism
+- vitamin & cofactor metabolism
 
 Use the Map menu to load a process map:
 
