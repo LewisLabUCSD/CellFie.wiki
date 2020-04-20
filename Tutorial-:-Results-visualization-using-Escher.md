@@ -1,23 +1,20 @@
-Visualizing CellFie scores in Escher
-
-
 Users may easily visualize their CellFie tasks using the Escher webtool.  For this you will need:
-1)	File containing the list of essential reactions and their associated scores for each sample (extracted from detailScoring.csv)
-2)	Escher maps for the CellFie tasks
-3)	COBRA model used for the CellFie analysis (optional)
+- File containing the list of essential reactions and their associated scores for each sample (extracted from detailScoring.csv)
+- Escher maps for the CellFie tasks
+- COBRA model used for the CellFie analysis (optional)
 
-1.	Extracting reaction scores from the detailScoring matrix
+## 1.	Extracting reaction scores from the detailScoring matrix
 
-1.1	The detailScoring file
+### 1.1	The detailScoring file
 The detailScoring.csv file contains 8 columns for each sample with detailed information about the essential reaction scores:
-Column 1: sample ID
-Column 2: task ID
-Column 3: task score for this sample
-Column 4: binary task score for this sample
-Column 5: essential reaction associate with this task
-Column 6: expression score associated with the reaction listed in column 5
-Column 7: gene used to determine the expression of the reaction in column 5
-Column 8: original expression value of the gene listed in column 7
+- Column 1: sample ID
+- Column 2: task ID
+- Column 3: task score for this sample
+- Column 4: binary task score for this sample
+- Column 5: essential reaction associate with this task
+- Column 6: expression score associated with the reaction listed in column 5
+- Column 7: gene used to determine the expression of the reaction in column 5
+- Column 8: original expression value of the gene listed in column 7
 
 Information is concatenated horizontally therefore columns 9-16 will contain information for sample 2, columns 17-24 will contain information for sample 3, etc.
 
