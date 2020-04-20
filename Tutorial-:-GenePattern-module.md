@@ -2,10 +2,12 @@
 Gene expression matrix can be provided in .mat, .csv, or .xlsx 
 - For **mat** files, you need to provide a structure variable (named e.g. data) containing a cell field named “genes” containing the NCBI Entrez gene ID (one gene by cell) and a double field named “value” containing a matrix with gene expression value for each of the sample you want to evaluate (i.e. with rows corresponding to genes and columns corresponding to samples). See available example [dataTest.mat](https://github.com/LewisLabUCSD/CellFie/blob/master/test/suite/dataTest.mat) 
 - For **csv** or **xlsx** files, you need to provide an expression matrix with rows corresponding to genes and columns corresponding to samples. The first column is the list of genes NCBI Entrez gene ID and the first header row should start with “genes” and be followed by the name of each sample present in your dataset. See available example [dataTest.csv](https://github.com/LewisLabUCSD/CellFie/blob/master/test/suite/dataTest.csv) or [dataTest.xlsx](https://github.com/LewisLabUCSD/CellFie/blob/master/test/suite/dataTest.xlsx) 
-- **Note**\*: The list of genes and associated NCBI Entrez ID present in each reference model can be [downloaded here](https://github.com/LewisLabUCSD/CellFie/raw/master/docs/NCBI_Entrez_gene_ID_models.xlsx) 
+- **Note**: The list of genes and associated NCBI Entrez ID present in each reference model can be [downloaded here](https://github.com/LewisLabUCSD/CellFie/raw/master/docs/NCBI_Entrez_gene_ID_models.xlsx) 
 
 ## 2.	The CellFie GenePattern Module
-Navigate to the [CellFie Module](https://genepattern.org/).  The following steps will walk you through how to set up the analysis.
+To access the CellFie module, enter the [GenePattern website](https://genepattern.org/) and click on **Use GenePattern**. Register a new account or log in to the [GenePattern in the Amazon Cloud](https://cloud.genepattern.org/gp/pages/login.jsf). Search the CellFie module in the list of available modules.  
+
+The following steps will walk you through how to set up the analysis.
 
 ### 2.1.	Basic Parameters
 CellFie requires three user defined inputs:
@@ -16,18 +18,47 @@ CellFie requires three user defined inputs:
 - **ReferenceModel**\* - Name of the reference model to use to compute metabolic task scores.The drop down menu will prompt you to choose the species specific [genome-scale metabolic model](https://github.com/LewisLabUCSD/CellFie/wiki/List-of-available-genome-scale-models) to be used for the analysis.  The example [dataTest.csv](https://github.com/LewisLabUCSD/CellFie/blob/master/test/suite/dataTest.csv) is a set of data from  a human cell, therefore users would select **Human_recon_2_2**\*.  If you are unsure which model to select, you can check out these lists of [NCBI Entrez IDs] (https://github.com/LewisLabUCSD/CellFie/raw/master/docs/NCBI_Entrez_gene_ID_models.xlsx)  present in each of the reference models to ensure compatibility with your data.
 
 ### 2.2.	Advanced Parameters
+These parameters will determine the thresholding used for the analysis.  Without user input, these parameters default to the method described in the manuscript “…” (local threshold approach + minmaxmean with the lower and upper bounds set to 25 and 75 respectively).
 
-- **ThreshType**\* - The thresholding type to use (global or local). See section “Threshold definition” for more details. 
-- **PercentileOrValue**\* - The type of threshold to use (user-supplied cutoff values or cutoff percentiles). See section “Threshold definition” for more details. 
-- **LocalThresholdType**\* - The type of local thresholding (minmaxmean or mean). See section “Threshold definition” for more details. 
-- **ThresholdLowerBound**\* - The lower bound to use for thresholding (value or percentile). See section “Threshold definition” for more details. 
-- **ThresholdUpperBound**\* - The upper bound to use for thresholding (value or percentile). See section “Threshold definition” for more details. 
+Users have the option to change the type of thresholding by modifying the advanced parameters:
 
-## GenePattern Module Outputs
-The GenePattern tool provides 5 outputs.
+- **Thresholding Approach**\* - Use the drop-down menu to select one of two thresholding methods, either **global** (the threshold is the same for all the genes) or **local** (the threshold is gene specific).  See [here] (https://github.com/LewisLabUCSD/CellFie/wiki/Threshold-definition) for more details. 
+- **Percentile Or Value**\* - The threshold can be defined using a strict value introduced by the user (value) or based on a percentile of the expression value distribution (percentile). See [here] (https://github.com/LewisLabUCSD/CellFie/wiki/Threshold-definition) for more details. 
+<img src="https://github.com/LewisLabUCSD/CellFie/blob/master/Images/GenePatternTutorial/GP_image22A.png">
 
+If you selected the _**global thresholding approach**_:
+- **Global Cutoff**\* - Enter the value or percentile defining the gene activity threshold.
+<img src="https://github.com/LewisLabUCSD/CellFie/blob/master/Images/GenePatternTutorial/GP_image22B.png">
+
+If you selected local _**thresholding approach**_:
+- **Local Threshold Type**\* - Use the drop-down menu to define the type of local approach; either **mean** (the threshold for a gene is defined as the mean expression value of this gene across all the samples) or **minmaxmean** (the threshold for a gene is determined by the mean of expression values observed for that gene among all the samples BUT the threshold : (i) must be higher or equal to a lower bound and (ii) must be lower or equal to an upper bound).
+- **LowerBound**\* - If you selected the type **minmaxmean** for the local thresholding approach, this parameter specifies the lower bound used to define which gene are always inactive (enter a value or a percentile).
+- **UpperBound**\* - If you selected the type **minmaxmean** for the local thresholding approach, this parameter specifies the upper bound used to define which gene are always inactive (enter a value or a percentile).
+<img src="https://github.com/LewisLabUCSD/CellFie/blob/master/Images/GenePatternTutorial/GP_image22C.png">
+
+##3. GenePattern Module Outputs
+Once your run has finished successfully, you will see a blue checkmark in the top right corner of the window.
+<img src="https://github.com/LewisLabUCSD/CellFie/blob/master/Images/GenePatternTutorial/GP_image3.png">
+
+###3.1	Downloading your results
+Results can be downloaded by navigating to the Jobs tab on the right hand panel, clicking on your CellFie run, and selecting Download Job.
+<img src="https://github.com/LewisLabUCSD/CellFie/blob/master/Images/GenePatternTutorial/GP_image31.png">
+
+###3.2	Description of the output files
+The GenePattern tool provides 6 outputs.
 - **Stdout.txt**  - a text file containing the log information of the job submitted
 - **taskInfo.csv** - File containing the descriptive information about the 195 tasks assessed
 - **score.csv** - File containing the matrix of relative quantifications of the activity of the 195 metabolic tasks (rows) for each sample (columns) of the input data set. Note that if the results present metabolic tasks associated with a negative score, it means that they cannot be calculated either due to the lack of gene expression data or due to the lack of gene information in the reference model used ([download the list](https://doi.org/10.1371/journal.pcbi.1006867.s006) of supported metabolic task for each reference model).
 - **score_binary.csv** – File containing the binary version of the metabolic task score matrix.
+- **detailScoring.csv** – This file contains 8 columns for each sample with detailed information about the essential reaction scores:
+i.	Column 1: sample ID
+ii.	Column 2: task ID
+iii.	Column 3: task score for this sample
+iv.	Column 4: binary task score for this sample
+v.	Column 5: essential reaction associated with this task
+vi.	Column 6: expression score associated with the reaction listed in column 5
+vii.	Column 7: gene used to determine the expression of the reaction in column 5
+viii.	Column 8: original expression value of the gene listed in column 7
+Information is concatenated horizontally therefore columns 9-16 will contain information for sample 2, columns 17-24 will contain information for sample 3, etc.
+
 - **Cellfieout.mat**  - Matlab files containing the information related to the tasks (i.e., taskInfos), and the two score matrices (score and score_binary).
