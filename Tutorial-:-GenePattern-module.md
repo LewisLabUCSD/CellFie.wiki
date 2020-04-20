@@ -18,17 +18,18 @@ CellFie requires three user defined inputs:
 - **ReferenceModel**\* - Name of the reference model to use to compute metabolic task scores.The drop down menu will prompt you to choose the species specific [genome-scale metabolic model](https://github.com/LewisLabUCSD/CellFie/wiki/List-of-available-genome-scale-models) to be used for the analysis.  The example [dataTest.csv](https://github.com/LewisLabUCSD/CellFie/blob/master/test/suite/dataTest.csv) is a set of data from  a human cell, therefore users would select **Human_recon_2_2**.  If you are unsure which model to select, you can check out these lists of [NCBI Entrez IDs](https://github.com/LewisLabUCSD/CellFie/raw/master/docs/NCBI_Entrez_gene_ID_models.xlsx)  present in each of the reference models to ensure compatibility with your data.
 
 ### 2.2.	Advanced Parameters
-These parameters will determine the thresholding used for the analysis.  Without user input, these parameters default to the method described in the manuscript “…” (local threshold approach + minmaxmean with the lower and upper bounds set to 25 and 75 respectively).
+Multiple thresholding approaches can be used to compute the metabolic task score. These approaches are used to determine the set of genes that are active in the conditions represented by the experimental dataset. In the original manuscript presenting CellFie, the threshold of a gene is defined by the mean value of its expression over all the samples coming from the same dataset with exceptions that the threshold need to be higher or equal the 25th percentile of the overall gene expression value distribution and lower or equal to the 75th percentile (i.e. local + minmaxmean with the lower and upper bounds set to 25 and 75 respectively). Therefore, without further user input, the parameters related to the thresholding approach will be set to these ones as default. Note that we have recently benchmarked the influence of these choices on the definition of the set of active genes and observed that this parameter combination presented the best performance. We refer the reader to the following publication for more details: [Richelle A, Joshi C, Lewis NE (2019) Assessing key decisions for transcriptomic data integration in biochemical networks. PLOS Computational Biology 15(7): e1007185.](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1007185)
 
 Users have the option to change the type of thresholding by modifying the advanced parameters:
 
-- **Thresholding Approach**\* - Use the drop-down menu to select one of two thresholding methods, either **global** (the threshold is the same for all the genes) or **local** (the threshold is gene specific).  See [here] (https://github.com/LewisLabUCSD/CellFie/wiki/Threshold-definition) for more details. 
-- **Percentile Or Value**\* - The threshold can be defined using a strict value introduced by the user (value) or based on a percentile of the expression value distribution (percentile). See [here] (https://github.com/LewisLabUCSD/CellFie/wiki/Threshold-definition) for more details. 
-<img src="https://github.com/LewisLabUCSD/CellFie/blob/master/Images/GenePatternTutorial/GP_image22A.png">
+
+- **Thresholding Approach**\* - Use the drop-down menu to select one of two thresholding methods, either **global** (the threshold is the same for all the genes) or **local** (the threshold is gene specific).  See [here](https://github.com/LewisLabUCSD/CellFie/wiki/Threshold-definition) for more details. 
+- **Percentile Or Value**\* - The threshold can be defined using a strict value introduced by the user (value) or based on a percentile of the expression value distribution (percentile). See [here](https://github.com/LewisLabUCSD/CellFie/wiki/Threshold-definition) for more details. 
+
 
 If you selected the _**global thresholding approach**_:
 - **Global Cutoff**\* - Enter the value or percentile defining the gene activity threshold.
-<img src="https://github.com/LewisLabUCSD/CellFie/blob/master/Images/GenePatternTutorial/GP_image22B.png">
+
 
 If you selected local _**thresholding approach**_:
 - **Local Threshold Type**\* - Use the drop-down menu to define the type of local approach; either **mean** (the threshold for a gene is defined as the mean expression value of this gene across all the samples) or **minmaxmean** (the threshold for a gene is determined by the mean of expression values observed for that gene among all the samples BUT the threshold : (i) must be higher or equal to a lower bound and (ii) must be lower or equal to an upper bound).
