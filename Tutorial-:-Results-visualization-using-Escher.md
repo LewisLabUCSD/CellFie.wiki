@@ -42,37 +42,47 @@ Reaction data can also be loaded in the form of a JSON file.  Check out this [Es
 ## 2.	Creating CellFie Escher maps
 
 ### 2.1 Launching a blank workspace in Escher  
-When you open the Escher website, you will see a launch page that looks like this:
+When you open the [Escher website](https://escher.github.io/#/), you will see a launch page that looks like this:
 
+<img src="https://github.com/LewisLabUCSD/CellFie/blob/master/Images/image1.png">
 
 Select None for both Map and Model (you will be uploading your own CellFie maps and models later).  Then click Load map to open the Escher builder.
 
 ### 2.2 Loading the CellFie process map
-There are 6 CellFie Escher maps that can be used to visualized various metabolic processes: 1) amino acid metabolism, 2) carbohydrate metabolism, 3) energy & nucleotide metabolism, 4) glycan metabolism, 5) lipids metabolism, and 6) vitamin & cofactor metabolism.  Use the Map menu to load a process map:
+There are 6 [CellFie Escher maps](https://github.com/LewisLabUCSD/CellFie/tree/master/Escher%20maps) that can be used to visualized various metabolic processes: 
+1) amino acid metabolism, 
+2) carbohydrate metabolism, 
+3) energy & nucleotide metabolism, 
+4) glycan metabolism, 
+5) lipids metabolism, and 
+6) vitamin & cofactor metabolism.  
 
+Use the Map menu to load a process map:
+
+<img src="https://github.com/LewisLabUCSD/CellFie/blob/master/Images/image2.png">
  
 
 ### 2.3 Loading COBRA model (optional)
 Use the Model menu to upload the COBRA model used during your CellFie run:
-
+<img src="https://github.com/LewisLabUCSD/CellFie/blob/master/Images/image3.png">
  
 
 ### 2.4 Loading the reaction scores for the sample you want to visualize
 Load your reaction scores (CSV or JSON) using the Data menu:
-
+<img src="https://github.com/LewisLabUCSD/CellFie/blob/master/Images/image4.png">
  
 
-Reaction scores are visualized by changing the color, thickness, and labels of reaction arrows.  The specific visual styles can be modified in the Settings menu.  When data is not present for a specific reaction, then the text label will read “nd” which means “no data.”
+Reaction scores are visualized by changing the color, thickness, and labels of reaction arrows.  The specific visual styles can be modified in the [Settings](https://escher.readthedocs.io/en/latest/getting_started.html#settings) menu.  When data is not present for a specific reaction, then the text label will read “nd” which means “no data.”
 
 An example of carbohydrate metabolism might look like this:
 
- 
+<img src="https://github.com/LewisLabUCSD/CellFie/blob/master/Images/image5.png">
 
 
 ### 2.5 Saving your CellFie map
 You can use the Map menu to export your CellFie visualization as a PNG or SVG file:
 
- 
+<img src="https://github.com/LewisLabUCSD/CellFie/blob/master/Images/image6.png">
 
 
 
