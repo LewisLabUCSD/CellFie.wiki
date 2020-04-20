@@ -9,13 +9,13 @@ See below the content of the wiki :
 
 - [A tutorial to visualize GenePattern results using Escher](https://github.com/LewisLabUCSD/CellFie/wiki/Tutorial-:-Results-visualization-using-Escher)
 
--[A description of the genome-scale models available to compute the metabolic tasks](https://github.com/LewisLabUCSD/CellFie/wiki/List-of-available-genome-scale-models)
+- [A description of the genome-scale models available to compute the metabolic tasks](https://github.com/LewisLabUCSD/CellFie/wiki/List-of-available-genome-scale-models)
 
--[An explanation of the computation framework of the metabolic task scores](https://github.com/LewisLabUCSD/CellFie/wiki/Computation-framework-of-the-metabolic-tasks)
+- [An explanation of the computation framework of the metabolic task scores](https://github.com/LewisLabUCSD/CellFie/wiki/Computation-framework-of-the-metabolic-tasks)
 
--[Threshold definition](https://github.com/LewisLabUCSD/CellFie/wiki/Threshold-definition)
+- [An explanation on the threshold definition used in the computation framework](https://github.com/LewisLabUCSD/CellFie/wiki/Threshold-definition)
 
--[Information about the curation process of the metabolic tasks](https://github.com/LewisLabUCSD/CellFie/wiki/Information-about-the-curation-of-metabolic-tasks)
+- [Information about the curation process of the metabolic tasks](https://github.com/LewisLabUCSD/CellFie/wiki/Information-about-the-curation-of-metabolic-tasks)
 
 
 We welcome any comments, bug reports, and feature requests. Please send all feedback to arichelleres@gmail.com
