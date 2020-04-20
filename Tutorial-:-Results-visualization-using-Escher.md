@@ -18,31 +18,31 @@ The detailScoring.csv file contains 8 columns for each sample with detailed info
 
 Information is concatenated horizontally therefore columns 9-16 will contain information for sample 2, columns 17-24 will contain information for sample 3, etc.
 
-1.2	Extracting sample reaction scores into a file compatible with Escher (CSV or JSON)
+### 1.2	Extracting sample reaction scores into a file compatible with Escher (CSV or JSON)
 A data file needs to be made for every sample you want to visualize.    A CSV data file should have 1 header row, 1 reaction ID column, and 1 data value column containing the reaction scores.  To do this, simply copy-paste the essential reaction and expression score columns from detailScoring (columns 5 and 6 respectively) into a new document.  An example might look like this:
  
 Reaction data can also be loaded in the form of a JSON file.  Check out this Escher tutorial to guide you in generating proper JSON data files.
 
-2.	Creating CellFie Escher maps
+## 2.	Creating CellFie Escher maps
 
-2.1 Launching a blank workspace in Escher  
+### 2.1 Launching a blank workspace in Escher  
 When you open the Escher website, you will see a launch page that looks like this:
 
  
 
 Select None for both Map and Model (you will be uploading your own CellFie maps and models later).  Then click Load map to open the Escher builder.
 
-2.2 Loading the CellFie process map
+### 2.2 Loading the CellFie process map
 There are 6 CellFie Escher maps that can be used to visualized various metabolic processes: 1) amino acid metabolism, 2) carbohydrate metabolism, 3) energy & nucleotide metabolism, 4) glycan metabolism, 5) lipids metabolism, and 6) vitamin & cofactor metabolism.  Use the Map menu to load a process map:
 
  
 
-2.3 Loading COBRA model (optional)
+### 2.3 Loading COBRA model (optional)
 Use the Model menu to upload the COBRA model used during your CellFie run:
 
  
 
-2.4 Loading the reaction scores for the sample you want to visualize
+### 2.4 Loading the reaction scores for the sample you want to visualize
 Load your reaction scores (CSV or JSON) using the Data menu:
 
  
@@ -54,7 +54,7 @@ An example of carbohydrate metabolism might look like this:
  
 
 
-2.5 Saving your CellFie map
+### 2.5 Saving your CellFie map
 You can use the Map menu to export your CellFie visualization as a PNG or SVG file:
 
  
