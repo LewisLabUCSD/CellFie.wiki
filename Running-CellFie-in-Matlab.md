@@ -1,16 +1,10 @@
-## Install
+## System Requirement
+- [Cobra Toolbox](https://github.com/opencobra/cobratoolbox). Please follow carefully the Cobra Toolbox installation instructions. Note : the installation of the solvers is not necessary for running CellFie
+- A matlab version newer than R2014b
 
-- Install matlab 2016b
+## Installation
 
-- Install cobra
-
-Download git,curl and cobratoolbox
-```bash
-# bash
-sudo apt-get install git-all curl
-git clone https://github.com/opencobra/cobratoolbox.git <desired path to cobra>/cobratoolbox
-```
-run initialization in matlab
+Initialization of Cobra Toolbox in Matlab
 ```matlab
 % matlab
 cd <path to cobra>
@@ -18,15 +12,13 @@ initCobraToolbox
 addpath(genpath(<path to cobra>));
 savepath
 ```
-Note: installing the solvers is not necessary for cellfie
 
-- Install cellfie
-Download Cellfie
+Download CellFie in the bash 
 ```bash
 # bash
-git clone https://github.com/ResearchSoftwareInstitute/CellFie.git <desired path to cellfie>/CellFie
+git clone https://github.com/LewisLabUCSD/CellFie.git <desired path to cellfie>/CellFie
 ```
-Initialize Cellfie
+Initialization of CellFie in matlab
 ```matlab
 % matlab
 cd <path to cellfie>
@@ -35,7 +27,7 @@ addpath(genpath(<path to cellfie>));
 savepath
 ```
 ## Quick Start
-Run in matlab
+Run in the code in matlab
 ```matlab
 %matlab
 % expression matrix: entrez ids x samples
@@ -59,20 +51,4 @@ param.value_low=25;
 param.value_high=75;
 
 [score, score_binary ,taskInfos, detailScoring]=CellFie(data,SampleNumber,ref,param);
-```
-### Run matlab cellfie wrapper
-
-```matlab
-execCellfie('test/suite/dataTest.mat','3','MT_recon_2_2_entrez.mat','local',
-  'value','minmaxmean','25','75','outtmp')
-execCellfie('test/suite/dataTest.csv','3','MT_recon_2_2_entrez.mat','local',
-  'value','minmaxmean','25','75','outtmp)
-```
-### Run bash wrapper for MCR compiled cellfie wrapper
-```bash
-MCR=/usr/local/MATLAB/MATLAB_Runtime/v94
-./matlab_compiled/execCellfie/for_redistribution_files_only/run_execCellfie.sh $MCR 
-  test/suite/dataTest.mat 3 MT_recon_2_2_entrez.mat local value minmaxmean 25 75 outtmp
-./matlab_compiled/execCellfie/for_redistribution_files_only/run_execCellfie.sh $MCR
-  test/suite/dataTest.csv 3 MT_recon_2_2_entrez.mat local value minmaxmean 25 75 outtmp
 ```
