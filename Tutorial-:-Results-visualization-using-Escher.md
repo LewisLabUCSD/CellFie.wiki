@@ -28,7 +28,7 @@ Reaction data can also be loaded in the form of a JSON file.  Check out this Esc
 ### 2.1 Launching a blank workspace in Escher  
 When you open the Escher website, you will see a launch page that looks like this:
 
- /***
+/***
 | Rxn ID      | Rxn Score  |
 |-------------|------------|
 |L_LACtcm     |6,181       |
@@ -45,6 +45,7 @@ When you open the Escher website, you will see a launch page that looks like thi
 |SUCD1m       |4,173       |
 |SUCOAS1m     |3,560       |
 ***/
+
 Select None for both Map and Model (you will be uploading your own CellFie maps and models later).  Then click Load map to open the Escher builder.
 
 ### 2.2 Loading the CellFie process map
