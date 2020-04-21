@@ -27,7 +27,7 @@ Example : this is the [detailScoring](https://github.com/LewisLabUCSD/CellFie/bl
 The Reaction Activity Level corresponds to the essential reaction and expression score (the columns 5 and 6 of the detailScoring file). This information should be extracted as a separated CSV file for submission to Escher website. To do this, simply copy-paste the columns 5 and 6 of the detailScoring file into a new document. 
 Example: this is the [Reaction Activity Level file](https://github.com/LewisLabUCSD/CellFie/blob/master/test/suite/EscherDataTest1.csv) that you should extract from the [detailScoring](https://github.com/LewisLabUCSD/CellFie/blob/master/test/suite/detailScoring.csv) file.
 
-More information about Escher compatible data format can be found [here] (https://escher.readthedocs.io/en/latest/getting_started.html#loading-reaction-gene-and-metabolite-data)
+More information about Escher compatible data format can be found [here](https://escher.readthedocs.io/en/latest/getting_started.html#loading-reaction-gene-and-metabolite-data)
 
 
 ## 2.	Visualizing on CellFie Escher maps
