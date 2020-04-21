@@ -1,7 +1,6 @@
 Users may easily visualize their CellFie tasks using the [Escher webtool](https://escher.github.io/#/).  For this you will need:
 - File containing the list of essential reactions and their associated scores for each sample (extracted from detailScoring.csv)
 - [Escher maps](https://github.com/LewisLabUCSD/CellFie/tree/master/Escher%20maps) for the CellFie tasks
-- The genome-scale model used for the CellFie analysis (optional)
 
 ## 1.	Extracting reaction scores from the detailScoring matrix
 
@@ -62,12 +61,7 @@ Use the Map menu to load a process map:
 <img src="https://github.com/LewisLabUCSD/CellFie/blob/master/Images/EscherTutorial/image2.png">
  
 
-### 2.3 Loading COBRA model (optional)
-Use the Model menu to upload the COBRA model used during your CellFie run:
-<img src="https://github.com/LewisLabUCSD/CellFie/blob/master/Images/EscherTutorial/image3.png">
- 
-
-### 2.4 Loading the reaction scores for the sample you want to visualize
+### 2.3 Loading the reaction scores for the sample you want to visualize
 Load your reaction scores (CSV or JSON) using the Data menu:
 <img src="https://github.com/LewisLabUCSD/CellFie/blob/master/Images/EscherTutorial/image4.png">
  
@@ -79,7 +73,7 @@ An example of carbohydrate metabolism might look like this:
 <img src="https://github.com/LewisLabUCSD/CellFie/blob/master/Images/EscherTutorial/image5.png">
 
 
-### 2.5 Saving your CellFie map
+### 2.4 Saving your CellFie map
 You can use the Map menu to export your CellFie visualization as a PNG or SVG file:
 
 <img src="https://github.com/LewisLabUCSD/CellFie/blob/master/Images/EscherTutorial/image6.png">
