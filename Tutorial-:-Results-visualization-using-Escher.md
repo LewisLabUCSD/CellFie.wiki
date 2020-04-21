@@ -1,8 +1,13 @@
+:warning: This tutorial ONLY works for results generated using as reference the Human Recon.2.2 or the CHO cell model :warning:
+
+
 Users may easily visualize their CellFie tasks using the [Escher webtool](https://escher.github.io/#/).  For this you will need:
-- File containing the list of essential reactions and their associated scores for each sample (extracted from detailScoring.csv)
+- Reaction Activity Level - File containing the list of essential reactions and their associated scores for each sample 
 - [Escher maps](https://github.com/LewisLabUCSD/CellFie/tree/master/Escher%20maps) for the CellFie tasks
 
-## 1.	Extracting reaction scores from the detailScoring matrix
+## 1.	Extracting Reaction Activity Level from CellFie module results
+
+One of the output of the CellFie module is a csv file named detailScoring. This file contains the Reaction Activity Level (i.e. the score of all essential reactions for each metabolic tasks) that can be overlaid on the Escher maps.
 
 ### 1.1	The detailScoring file
 The detailScoring.csv file contains 8 columns for each sample with detailed information about the essential reaction scores:
@@ -16,29 +21,16 @@ The detailScoring.csv file contains 8 columns for each sample with detailed info
 - Column 8: original expression value of the gene listed in column 7
 
 Information is concatenated horizontally therefore columns 9-16 will contain information for sample 2, columns 17-24 will contain information for sample 3, etc.
+Example : this is the [detailScoring](https://github.com/LewisLabUCSD/CellFie/blob/master/test/suite/detailScoring.csv) file that you should obtain if you run the Cellfie module with the [test dataset](https://github.com/LewisLabUCSD/CellFie/blob/master/test/suite/dataTest.csv), the Human Recon2.2 as reference model and the default parameters (local + percentile + minmaxmean + 25 + 75)
 
-### 1.2	Extracting sample reaction scores into a file compatible with Escher (CSV or JSON)
-A data file needs to be made for every sample you want to visualize.    A CSV data file should have 1 header row, 1 reaction ID column, and 1 data value column containing the reaction scores.  To do this, simply copy-paste the essential reaction and expression score columns from detailScoring (columns 5 and 6 respectively) into a new document.  An example might look like this:
+### 1.2	Extracting Reaction Activity Level
+The Reaction Activity Level corresponds to the essential reaction and expression score (the columns 5 and 6 of the detailScoring file). This information should be extracted as a separated CSV file for submission to Escher website. To do this, simply copy-paste the columns 5 and 6 of the detailScoring file into a new document. 
+Example: this is the [Reaction Activity Level file](https://github.com/LewisLabUCSD/CellFie/blob/master/test/suite/EscherDataTest1.csv) that you should extract from the [detailScoring](https://github.com/LewisLabUCSD/CellFie/blob/master/test/suite/detailScoring.csv) file.
 
-| Rxn ID      | Rxn Score  |
-|-------------|------------|
-|L_LACtcm     |6,181       |
-|L_LACtm      |3,714       |
-|NADH2_u10m   |0,001       |
-|SUCD1m       |4,173       |
-|PDHm         |2,637       |
-|ACONTm       |4,083       |
-|AKGDm        |2,637       |
-|CSm          |5,044       |
-|FUMm         |3,694       |
-|ICDHxm       |3,924       |
-|MDHm         |6,806       |
-|SUCD1m       |4,173       |
-|SUCOAS1m     |3,560       |
+More information about Escher compatible data format can be found [here] (https://escher.readthedocs.io/en/latest/getting_started.html#loading-reaction-gene-and-metabolite-data)
 
-Reaction data can also be loaded in the form of a JSON file.  Check out this [Escher tutorial](https://escher.readthedocs.io/en/latest/getting_started.html#loading-reaction-gene-and-metabolite-data) to guide you in generating proper JSON data files.
 
-## 2.	Creating CellFie Escher maps
+## 2.	Visualizing on CellFie Escher maps
 
 ### 2.1 Launching a blank workspace in Escher  
 When you open the [Escher website](https://escher.github.io/#/), you will see a launch page that looks like this:
@@ -47,8 +39,8 @@ When you open the [Escher website](https://escher.github.io/#/), you will see a 
 
 Select None for both Map and Model (you will be uploading your own CellFie maps and models later).  Then click Load map to open the Escher builder.
 
-### 2.2 Loading the CellFie process map
-There are 6 [CellFie Escher maps](https://github.com/LewisLabUCSD/CellFie/tree/master/Escher%20maps) that can be used to visualized various metabolic processes: 
+### 2.2 Loading the CellFie Escher map
+We created 6 [CellFie Escher maps](https://github.com/LewisLabUCSD/CellFie/tree/master/Escher%20maps) that can be used to visualized various metabolic processes: 
 - amino acid metabolism 
 - carbohydrate metabolism
 - energy & nucleotide metabolism
@@ -56,19 +48,22 @@ There are 6 [CellFie Escher maps](https://github.com/LewisLabUCSD/CellFie/tree/m
 - lipids metabolism
 - vitamin & cofactor metabolism
 
+:warning: These maps ONLY works for results generated using as reference the Human Recon.2.2 or the CHO cell model :warning:
+
+
 Use the Map menu to load a process map:
 
 <img src="https://github.com/LewisLabUCSD/CellFie/blob/master/Images/EscherTutorial/image2.png">
  
 
-### 2.3 Loading the reaction scores for the sample you want to visualize
-Load your reaction scores (CSV or JSON) using the Data menu:
+### 2.3 Loading the Reaction Activity Level file you want to visualize
+Load the Reaction Activity Level file using the Data menu:
 <img src="https://github.com/LewisLabUCSD/CellFie/blob/master/Images/EscherTutorial/image4.png">
  
 
 Reaction scores are visualized by changing the color, thickness, and labels of reaction arrows.  The specific visual styles can be modified in the [Settings](https://escher.readthedocs.io/en/latest/getting_started.html#settings) menu.  When data is not present for a specific reaction, then the text label will read “nd” which means “no data.”
 
-An example of carbohydrate metabolism might look like this:
+This is how the [carbohydrate metabolism map](https://github.com/LewisLabUCSD/CellFie/blob/master/Escher%20maps/Carbohydrates%20Metabolism.json) looks when overlaid with the example [Reaction Activity Level](https://github.com/LewisLabUCSD/CellFie/blob/master/test/suite/EscherDataTest1.csv) file:
 
 <img src="https://github.com/LewisLabUCSD/CellFie/blob/master/Images/EscherTutorial/image5.png">
 
