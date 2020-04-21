@@ -37,7 +37,7 @@ When you open the [Escher website](https://escher.github.io/#/), you will see a 
 
 <img src="https://github.com/LewisLabUCSD/CellFie/blob/master/Images/EscherTutorial/image1.png">
 
-Select None for both Map and Model (you will be uploading your own CellFie maps later).  Then click Load map to open the Escher builder.
+Select **None **for both **Map** and **Model** (you will be uploading your own CellFie maps later).  Then click **Load map** to open the Escher builder.
 
 ### 2.2 Loading the CellFie Escher map
 We created 6 [CellFie Escher maps](https://github.com/LewisLabUCSD/CellFie/tree/master/Escher%20maps) that can be used to visualized various metabolic processes: 
@@ -48,7 +48,7 @@ We created 6 [CellFie Escher maps](https://github.com/LewisLabUCSD/CellFie/tree/
 - lipids metabolism
 - vitamin & cofactor metabolism
 
-:warning: These maps ONLY works for results generated using as reference the Human Recon.2.2 or the CHO cell model :warning:
+:warning: These maps ONLY works for results generated using the Human Recon.2.2 or the CHO cell models :warning:
 
 
 Use the Map menu to load a process map:
