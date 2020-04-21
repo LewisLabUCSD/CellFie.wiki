@@ -1,4 +1,4 @@
-:warning: This tutorial ONLY works for results generated using as reference the Human Recon.2.2 or the CHO cell model :warning:
+:warning: This tutorial ONLY works for results generated using the Human Recon.2.2 or the CHO cell as reference models :warning:
 
 
 Users may easily visualize their CellFie tasks using the [Escher webtool](https://escher.github.io/#/).  For this you will need:
