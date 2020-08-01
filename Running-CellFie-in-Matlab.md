@@ -41,8 +41,8 @@ ref='MT_recon_2_2_entrez.mat';
 param.ThreshType='local';
 param.LocalThresholdType='minmaxmean';
 param.percentile_or_value='percentile';
-param.value_low=25;
-param.value_high=75;
+param.percentile_low=25;
+param.percentile_high=75;
 
 [score, score_binary ,taskInfos, detailScoring]=CellFie(data,SampleNumber,ref,param);
 ```
