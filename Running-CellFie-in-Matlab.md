@@ -11,8 +11,8 @@ git clone https://github.com/LewisLabUCSD/CellFie.git <desired path to cellfie>/
 Add CellFie to the Matlab path
 ```matlab
 % in matlab
-cd _PathToCellfie_ % Example - cd C:\User\CellFie-master
-addpath(genpath('_PathToCellfie_')) % Example - addpath(genpath('C:\User\CellFie-master'))
+cd PathToCellfie % Example - cd C:\User\CellFie-master
+addpath(genpath('PathToCellfie')) % Example - addpath(genpath('C:\User\CellFie-master'))
 ```
 
 ## Quick Start
