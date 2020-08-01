@@ -52,6 +52,7 @@ data
    ref                         Reference model used to compute the
                                metabolic task scores (e.g.,'MT_recon_2_2_entrez.mat')
 **OPTIONAL INPUTS:**
+
    param.ThreshType            Type of thresholding approach used
                                (i.e.,'global' or 'local') (default - local)
  related to the use of a GLOBAL thresholding approach - the threshold value is the same for all the genes
@@ -94,13 +95,10 @@ data
    param.minSum:               instead of using min and max, use min for AND and Sum
                                for OR (default: false, i.e. use min)
 **OUTPUTS:**
-   score                       relative quantification of the activity of a metabolic task in a specific condition
-                               based on the availability of data for multiple conditions
-   score_binary                binary version of the metabolic task score
-                               to determine whether a task is active or inactive in specific
-                               conditions
-  taskInfos                   Description of the metabolic task assessed
-   detailScoring               Matrix detailing the scoring
+* score - relative quantification of the activity of a metabolic task in a specific condition based on the availability of data for multiple conditions
+* score_binary - binary version of the metabolic task score to determine whether a task is active or inactive in specific conditions
+* taskInfos - Description of the metabolic task assessed
+* detailScoring - Matrix detailing the scoring
        1st column = sample ID
        2nd column = task ID
        3th column = task score for this sample
