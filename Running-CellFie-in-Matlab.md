@@ -46,8 +46,10 @@ You should obtain the following results for the [score](https://github.com/Lewis
 **INPUTS:**
 
 - **data**
+
      • **.gene** - cell array containing GeneIDs in the same format as model.genes
      • **.value** - mRNA expression data structure (genes x samples)associated to each gene metioned in data.gene
+
 - **SampleNumber** - Number of samples
 - **ref** - Reference model used to compute the metabolic task scores (e.g.,'MT_recon_2_2_entrez.mat')
 
