@@ -65,8 +65,9 @@ Parameters related to the use of a LOCAL thresholding approach - the threshold v
 - **param.percentile_or_value** - the threshold can be defined using a value introduced by the user ('value') or based on a percentile of the distribution of expression value of a  specific gene across all samples of your dataset ('percentile'-default)
 - **param.LocalThresholdType**  - option to define the type of local thresholding approach to use
 
- 'minmaxmean' (default options )- the threshold for a gene is determined by the mean of expression values observed for that gene among all the samples, tissues, or conditions BUT the threshold :(i) must be higher or equal to a lower bound and (ii) must be lower or equal to an upper bound.
- 'mean' -the threshold for a gene is defined as the mean expression value of this gene across all the samples, tissues, or conditions
+       'minmaxmean' (default options )- the threshold for a gene is determined by the mean of expression values observed for that gene among all the samples, tissues, or conditions BUT the threshold :(i) must be higher or equal to a lower bound and (ii) must be lower or equal to an upper bound.
+
+       'mean' -the threshold for a gene is defined as the mean expression value of this gene across all the samples, tissues, or conditions
 
 - **param.percentile_low** - lower percentile used to define which gene are always inactive in the case of use 'MinMaxMean' local thresholding approach (default = 25)
 - **param.percentile_high** - upper percentile used to define which gene are always active in the case of use 'MinMaxMean' local thresholding approach (default= 75)
