@@ -39,18 +39,19 @@ You should obtain the following results for the [score](https://github.com/Lewis
 
 
 ## Details on the function Start
-% USAGE:
-    [score, score_binary ,taskInfos, detailScoring]=CellFie(data,SampleNumber,ref,param)
+**USAGE:**
 
-% INPUTS:
-%data
+[score, score_binary ,taskInfos, detailScoring]=CellFie(data,SampleNumber,ref,param)
+
+**INPUTS:**
+data
        .gene                   cell array containing GeneIDs in the same
                                format as model.genes
        .value                  mRNA expression data structure (genes x samples)associated to each gene metioned in data.gene
    SampleNumber                Number of samples
    ref                         Reference model used to compute the
                                metabolic task scores (e.g.,'MT_recon_2_2_entrez.mat')
- OPTIONAL INPUTS:
+**OPTIONAL INPUTS:**
    param.ThreshType            Type of thresholding approach used
                                (i.e.,'global' or 'local') (default - local)
  related to the use of a GLOBAL thresholding approach - the threshold value is the same for all the genes
@@ -92,7 +93,7 @@ You should obtain the following results for the [score](https://github.com/Lewis
  related to the gene mapping approach used
    param.minSum:               instead of using min and max, use min for AND and Sum
                                for OR (default: false, i.e. use min)
- OUTPUTS:
+**OUTPUTS:**
    score                       relative quantification of the activity of a metabolic task in a specific condition
                                based on the availability of data for multiple conditions
    score_binary                binary version of the metabolic task score
