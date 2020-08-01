@@ -5,7 +5,7 @@
 An alternative approach for the interpretation of omics data (e.g., differentially expressed genes) that captures the simplicity of enrichment analyses, while providing deeper mechanistic insights into how differential expression impacts specific cellular functions. This approach enables the investigation of hundreds of metabolic tasks curated from literature covering 7 major metabolic activities of a cell (energy generation, nucleotide, carbohydrate, amino acid, lipid, vitamin & cofactor and glycan metabolism) and 4 mammalian organisms (human, rat, mouse and CHO cells). This platform can be used to predict the activity of these metabolic functions from transcriptomic data to comprehensively quantify the propensity of a cell line or tissue to express a metabolic function.
 
 See below the content of the wiki :
-- [A tutorial of the GenePattern Module with a description of input parameters and output results](https://github.com/LewisLabUCSD/CellFie/wiki/Description-of-GenePattern-Inputs-and-Outputs)
+- [A tutorial of the GenePattern Module with a description of input parameters and output results](https://github.com/LewisLabUCSD/CellFie/wiki/Tutorial-:-GenePattern-module)
 
 - [A tutorial to visualize GenePattern results using Escher](https://github.com/LewisLabUCSD/CellFie/wiki/Tutorial-:-Results-visualization-using-Escher)
 
