@@ -1,13 +1,15 @@
-- [A tutorial of the GenePattern Module with a description of input parameters and output results](https://github.com/LewisLabUCSD/CellFie/wiki/Tutorial-:-GenePattern-module)
+**Documentation**
+[CellFie computation framework](https://github.com/LewisLabUCSD/CellFie/wiki/Computation-framework-of-the-metabolic-tasks)
 
-- [A tutorial to visualize GenePattern results using Escher](https://github.com/LewisLabUCSD/CellFie/wiki/Tutorial-:-Results-visualization-using-Escher)
+[Gene expression threshold definition](https://github.com/LewisLabUCSD/CellFie/wiki/Threshold-definition)
 
-- [A description of the genome-scale models available to compute the metabolic tasks](https://github.com/LewisLabUCSD/CellFie/wiki/List-of-available-genome-scale-models)
+[Curation process of the metabolic tasks](https://github.com/LewisLabUCSD/CellFie/wiki/Information-about-the-curation-of-metabolic-tasks)
 
-- [An explanation of the computation framework of the metabolic task scores](https://github.com/LewisLabUCSD/CellFie/wiki/Computation-framework-of-the-metabolic-tasks)
+[Available genome-scale models](https://github.com/LewisLabUCSD/CellFie/wiki/List-of-available-genome-scale-models)
 
-- [An explanation on the threshold definition used in the computation framework](https://github.com/LewisLabUCSD/CellFie/wiki/Threshold-definition)
+**Tutorials**
+[Running CellFie Using GenePattern](https://github.com/LewisLabUCSD/CellFie/wiki/Tutorial-:-GenePattern-module)
 
-- [Information about the curation process of the metabolic tasks](https://github.com/LewisLabUCSD/CellFie/wiki/Information-about-the-curation-of-metabolic-tasks)
+[Visualize GenePattern results using Escher](https://github.com/LewisLabUCSD/CellFie/wiki/Tutorial-:-Results-visualization-using-Escher) 
 
-- [Running CellFie using Matlab](https://github.com/LewisLabUCSD/CellFie/wiki/Running-CellFie-in-Matlab)
+[Running CellFie using Matlab](https://github.com/LewisLabUCSD/CellFie/wiki/Running-CellFie-in-Matlab)
