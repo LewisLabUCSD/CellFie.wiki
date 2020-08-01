@@ -54,13 +54,13 @@ You should obtain the following results for the [score](https://github.com/Lewis
 
 - **param.ThreshType** - Type of thresholding approach used (i.e.,'global' or 'local') (default - local)
 
- # Parameters related to the use of a GLOBAL thresholding approach - the threshold value is the same for all the genes
+Parameters related to the use of a GLOBAL thresholding approach - the threshold value is the same for all the genes
 
 - **param.percentile_or_value** - the threshold can be defined using a value introduced by the user ('value') or based on a percentile of the distribution of expression value for all the genes and across all samples of your dataset ('percentile')
 - **param.percentile** - percentile from the distribution of expression values for all the genes and across all samples that will be used to define the threshold value
 - **param.value** - expression value for which a gene is considered as active or not (e.g., 5)
 
- # Parameters related to the use of a LOCAL thresholding approach - the threshold value is different for all the genes
+Parameters related to the use of a LOCAL thresholding approach - the threshold value is different for all the genes
 
 - **param.percentile_or_value** - the threshold can be defined using a value introduced by the user ('value') or based on a percentile of the distribution of expression value of a  specific gene across all samples of your dataset ('percentile'-default)
 - **param.LocalThresholdType**  - option to define the type of local thresholding approach to use
