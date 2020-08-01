@@ -1,31 +1,26 @@
 ## System Requirement
-- [Cobra Toolbox](https://github.com/opencobra/cobratoolbox). Please follow carefully the Cobra Toolbox installation instructions. Note : the installation of the solvers is not necessary for running CellFie
 - A Matlab version newer than R2014b
 
 ## Installation
-
-Initialization of Cobra Toolbox in Matlab
-```matlab
-% matlab
-cd <path to cobra>
-initCobraToolbox
-addpath(genpath(<path to cobra>));
-savepath
-```
 
 Download CellFie in the bash 
 ```bash
 # bash
 git clone https://github.com/LewisLabUCSD/CellFie.git <desired path to cellfie>/CellFie
 ```
-Initialization of CellFie in Matlab
+Add CellFie to the Matlab path
 ```matlab
 % matlab
-cd <path to cellfie>
-initCellFie
-addpath(genpath(<path to cellfie>));
-savepath
+cd _<path to cellfie>_
+addpath(genpath('_<path to cellfie>_'))
 ```
+example
+```matlab
+cd C:\User\CellFie-master
+addpath(genpath('C:\User\CellFie-master'))
+```
+
+
 ## Quick Start
 
 ```matlab
