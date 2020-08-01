@@ -38,7 +38,7 @@ param.percentile_high=75;
 You should obtain the following results for the [score](https://github.com/LewisLabUCSD/CellFie/blob/master/test/suite/dataRecon22_local_minmaxmean_percentile.score.csv), the [score_binary](https://github.com/LewisLabUCSD/CellFie/blob/master/test/suite/dataRecon22_local_minmaxmean_percentile.score_binary.csv) and the [taskInfos](https://github.com/LewisLabUCSD/CellFie/blob/master/test/suite/dataRecon22_local_minmaxmean_percentile.taskInfo.csv)
 
 
-## Details on the function Start
+## Details on the function
 **USAGE:**
 
 [score, score_binary ,taskInfos, detailScoring]=CellFie(data,SampleNumber,ref,param)
@@ -52,25 +52,21 @@ You should obtain the following results for the [score](https://github.com/Lewis
 
 **OPTIONAL INPUTS:**
 
-- **param.ThreshType** - Type of thresholding approach used
-                               (i.e.,'global' or 'local') (default - local)
- related to the use of a GLOBAL thresholding approach - the threshold value is the same for all the genes
-- **param.percentile_or_value** - the threshold can be defined using a value introduced by the user ('value')
-                               or based on a percentile of the distribution of expression value for all the
-                               genes and across all samples of your
-                               dataset ('percentile')
-- **param.percentile** - percentile from the distribution of
-                               expression values for all the genes and across all samples that will be
-                              used to define the threshold value
-- **param.value** - expression value for which a gene is
-                               considered as active or not (e.g., 5)
+- **param.ThreshType** - Type of thresholding approach used (i.e.,'global' or 'local') (default - local)
 
- related to the use of a LOCAL thresholding approach - the threshold value is different for all the genes
+ # Parameters related to the use of a GLOBAL thresholding approach - the threshold value is the same for all the genes
+
+- **param.percentile_or_value** - the threshold can be defined using a value introduced by the user ('value') or based on a percentile of the distribution of expression value for all the genes and across all samples of your dataset ('percentile')
+- **param.percentile** - percentile from the distribution of expression values for all the genes and across all samples that will be used to define the threshold value
+- **param.value** - expression value for which a gene is considered as active or not (e.g., 5)
+
+ # Parameters related to the use of a LOCAL thresholding approach - the threshold value is different for all the genes
+
 - **param.percentile_or_value** - the threshold can be defined using a value introduced by the user ('value') or based on a percentile of the distribution of expression value of a  specific gene across all samples of your dataset ('percentile'-default)
 - **param.LocalThresholdType**  - option to define the type of local thresholding approach to use
 
-                               - 'minmaxmean' (default options )- the threshold for a gene is determined by the mean of expression values observed for that gene among all the samples, tissues, or conditions BUT the threshold :(i) must be higher or equal to a lower bound and (ii) must be lower or equal to an upper bound.
-                               - 'mean' -the threshold for a gene is defined as the mean expression value of this gene across all the samples, tissues, or conditions
+ 'minmaxmean' (default options )- the threshold for a gene is determined by the mean of expression values observed for that gene among all the samples, tissues, or conditions BUT the threshold :(i) must be higher or equal to a lower bound and (ii) must be lower or equal to an upper bound.
+ 'mean' -the threshold for a gene is defined as the mean expression value of this gene across all the samples, tissues, or conditions
 
 - **param.percentile_low** - lower percentile used to define which gene are always inactive in the case of use 'MinMaxMean' local thresholding approach (default = 25)
 - **param.percentile_high** - upper percentile used to define which gene are always active in the case of use 'MinMaxMean' local thresholding approach (default= 75)
