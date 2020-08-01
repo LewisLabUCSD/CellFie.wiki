@@ -5,21 +5,15 @@
 
 Download CellFie in the bash 
 ```bash
-# bash
+# in the command bash
 git clone https://github.com/LewisLabUCSD/CellFie.git <desired path to cellfie>/CellFie
 ```
 Add CellFie to the Matlab path
 ```matlab
-% matlab
-cd _<path to cellfie>_
-addpath(genpath('_<path to cellfie>_'))
+% in matlab
+cd _PathToCellfie_ % Example - cd C:\User\CellFie-master
+addpath(genpath('_PathToCellfie_')) % Example - addpath(genpath('C:\User\CellFie-master'))
 ```
-example
-```matlab
-cd C:\User\CellFie-master
-addpath(genpath('C:\User\CellFie-master'))
-```
-
 
 ## Quick Start
 
