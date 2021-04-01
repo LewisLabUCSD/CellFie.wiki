@@ -8,7 +8,7 @@ We propose multiple options to define the threshold (see section Threshold Defin
     
 We further used the GPR rule associated with each reaction required for a task to decide which gene will be the main determinant of the enzyme abundance associated with this reaction and attribute the corresponding gene activity level. Therefore, each reaction involved in a task is associated with a reaction activity level (RAL) that corresponds to the preprocessed gene expression value of the gene selected as the main determinant for this reaction.
     
-We also computed the significance of each gene selected with regard to its overall use in the observed condition. Actually, some genes will be mapped to multiples reactions (e.g. promiscuous enzyme). Therefore, we assume that it may exist some competition between the reactions using this gene.  We define the significance of a gene (S) by its specificity for a reaction by the inverse of the number of reactions in which this gene is used as the main determinant.
+We also computed the significance of each gene selected with regard to its overall use in the observed condition. Actually, some genes will be mapped to multiples reactions (e.g. promiscuous enzyme). Therefore, we assume that it may exist some competition between the reactions using this gene.  We define the significance of a gene (S) by its specificity for a reaction. It os computed as the inverse of the number of reactions in which this gene is used as the main determinant.
     
 Finally, the metabolic score can be computed as the mean of the product of the activity level of each reaction with the significance of its associated gene:
     
