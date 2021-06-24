@@ -18,3 +18,7 @@ MT score provides a relative quantification of the activity of a metabolic task 
 
 **References**   
 [Richelle A, Chiang AWT, Kuo CC, Lewis NE (2019) Increasing consensus of context-specific metabolic models by integrating data-inferred cell functions. PLOS Computational Biology 15(4): e1006867](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1006867)
+
+
+**Notes**
+The concept of “metabolic tasks” was originally introduced as a model benchmarking tool to evaluate the quality and capabilities of genome-scale metabolic models. However, these studies used various frameworks to define the cell’s capacity to sustain a metabolic task. Therefore, the library of metabolic tasks differed across studies in content and form preventing the comparison of results from the various studies. Thus, we unified the formalism of the metabolic tasks and the associated computational framework for their use in the modelling context. This framework is available in COBRA Toolbox 3.0 under the script _checkMetabolicTasks_ (see Richelle et al., 2019 for more details)
